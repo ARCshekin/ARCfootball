@@ -1,38 +1,33 @@
 # ARCfootball
-Hey everybody. This is my first library, helps you to work with football in Python. Yes, it is looking for football matches, transfers and statistics. Easy to use! You are welcome
-I hope it will help you to write code)
-But how to use it?
 
-Well, that's easy:
-if you want to get info about matches, just write -> getting_info_matches(liga)
-it returns massive with dictionaries like:
-{
-  'date' : '01.01',
-  'home_team' : 'Russia',
-  'guest_team' : 'Spain',
-  'score' : '1(4):(3)1'
-}
-if you want to get info about results, just write -> getting_info_results(liga)
-it returns massive with dictionaries like:
-{
-  'place' : '2',
-  'name' : 'RB Leipzig',
-  'wins' : '19',
-  'loses' : '7',
-  'goal_scored' : '60',
-  'goal_missed' : '32',
-  'number' : '65'
-}
-if you want to get info about transfers, just write -> getting_info_transfers(liga)
-it returns massive with dictionaries like:
-{
-  'name' : 'Timo Werner forward',
-  'pr_club' : 'RB Leipzig',
-  'new_club' : 'Chelsea',
-  'links' : {
-              'name' : 'https://www.sports.ru/tags/151752095/',
-              'pr_club' : 'https://www.sports.ru/chelsea/transfers/',
-              'new_club' : 'https://www.sports.ru/rb-leipzig/transfers/'
-            }
-}
-So it is quite easy!
+A small Python utility for collecting football match, table, and transfer data.
+
+> This is an early learning project kept for historical reference. External page structure may have changed since it was written in 2021.
+
+## Features
+
+- Match schedules and scores
+- League table data
+- Transfer information and related links
+
+## Usage
+
+The implementation is contained in `main.py`. Import the function that matches the required data:
+
+```python
+from main import (
+    getting_info_matches,
+    getting_info_results,
+    getting_info_transfers,
+)
+
+matches = getting_info_matches("bundesliga")
+table = getting_info_results("bundesliga")
+transfers = getting_info_transfers("bundesliga")
+```
+
+Each function returns a list of dictionaries. Review `main.py` for the supported league identifiers and returned fields.
+
+## Status
+
+Legacy / educational project. It is not actively maintained and has no stability guarantee.
